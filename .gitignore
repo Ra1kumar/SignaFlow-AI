@@ -1,0 +1,15 @@
+# Node / Next
+frontend/node_modules/
+frontend/.next/
+frontend/.package-lock.json
+
+# Python / virtualenv
+__pycache__/
+*.pyc
+backend/venv/
+backend/__pycache__/
+
+# OS / editors
+.DS_Store
+.vscode/
+.env
